@@ -249,7 +249,7 @@
       font-weight: 700;
     }
 
-    /* ========== ÉVÉNEMENT SECTION (NOUVEAU) ========== */
+    /* ========== ÉVÉNEMENT SECTION ========== */
     .event-hero {
       background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
       color: white;
@@ -405,6 +405,28 @@
       border-radius: 20px;
       display: inline-block;
       font-weight: 600;
+    }
+
+    .event-fashion-img {
+      width: 100%;
+      max-width: 560px;
+      margin: 28px auto 0;
+      border-radius: 18px;
+      border: 4px solid var(--gold);
+      box-shadow: 0 12px 38px rgba(0,0,0,0.30);
+      position: relative;
+      z-index: 1;
+      object-fit: cover;
+      max-height: 420px;
+    }
+
+    .event-fashion-caption {
+      text-align: center;
+      margin-top: 10px;
+      font-size: 0.9rem;
+      opacity: 0.85;
+      position: relative;
+      z-index: 1;
     }
 
     .price-box {
@@ -912,6 +934,7 @@
       nav a { padding: 10px 16px; font-size: 0.85rem; }
       .event-grid { grid-template-columns: 1fr; }
       .price-row { flex-direction: column; align-items: center; }
+      .event-fashion-img { max-height: 320px; }
     }
 
     @media (max-width: 480px) {
@@ -934,7 +957,7 @@
     }
   </script>
   <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-<base target="_blank">
+  <base target="_blank">
 </head>
 
 <body>
@@ -949,12 +972,12 @@
     </p>
     <nav>
       <ul>
-        <li><a href="#presentation">Présentation</a></li>
-        <li><a href="#evenement">Événement</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#galerie">Galerie</a></li>
-        <li><a href="#video">Vidéo</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#presentation" target="_self">Présentation</a></li>
+        <li><a href="#evenement" target="_self">Événement</a></li>
+        <li><a href="#services" target="_self">Services</a></li>
+        <li><a href="#galerie" target="_self">Galerie</a></li>
+        <li><a href="#video" target="_self">Vidéo</a></li>
+        <li><a href="#contact" target="_self">Contact</a></li>
       </ul>
     </nav>
     <div class="translate-box">
@@ -984,28 +1007,21 @@
       </p>
     </section>
 
-    <!-- ÉVÉNEMENT (NOUVELLE SECTION) -->
+    <!-- ÉVÉNEMENT -->
     <section id="evenement" class="event-hero animate-on-scroll">
       <span class="event-badge">🎉 Grand Événement à venir</span>
       <h2>Grand Événement Solidaire</h2>
-      <p class="event-subtitle">Projet de moulin au Sénégal — Fête solidaire ouverte au public</p>
+      <p class="event-subtitle">Projet de moulin au Sénégal — Fête solidaire ouverte au public — Samedi 18 juillet 2026 à 20H</p>
 
       <div class="event-dates">
         <div class="date-box">
           <div class="day">18</div>
           <div class="month">Juillet</div>
           <div class="year">2026</div>
-          <span class="label">SAMEDI — Préparation</span>
-        </div>
-        <div class="date-box">
-          <div class="day">19</div>
-          <div class="month">Juillet</div>
-          <div class="year">2026</div>
-          <span class="label">DIMANCHE — Fête solidaire</span>
+          <div style="font-size:1.4rem; color:var(--gold); font-weight:900; margin:4px 0;">20H</div>
+          <span class="label">SAMEDI — Fête solidaire</span>
         </div>
       </div>
-
-
 
       <div class="event-grid">
         <div class="event-card">
@@ -1021,7 +1037,7 @@
           <span class="icon">🌍</span>
           <h4>Villages Concernés</h4>
           <ul>
-            <li>🇲🇱 Maroneme — Sénégal</li>
+            <li>🇸🇳 Maroneme — Sénégal</li>
             <li>🇸🇳 Sassar — Sénégal</li>
           </ul>
         </div>
@@ -1029,6 +1045,7 @@
           <span class="icon">🎵</span>
           <h4>Au Programme</h4>
           <ul>
+            <li><strong>Samedi 18 juillet 2026 — 20H</strong></li>
             <li>DJ : ECLAT EVENTS ROUEN</li>
             <li>Repas africain</li>
             <li>Musique & ambiance festive</li>
@@ -1037,18 +1054,26 @@
         </div>
       </div>
 
+      <img src="https://images.pexels.com/photos/29625823/pexels-photo-29625823.jpeg"
+           alt="Défilé de mode africaine"
+           class="event-fashion-img">
+      <p class="event-fashion-caption">Défilé de mode africaine, culture, partage et solidarité.</p>
+
       <div class="price-box">
-        <h4>🍽️ Tarif du Repas Africain</h4>
+        <h4>🍽️ Tarifs</h4>
         <div class="price-row">
           <div class="price-item">
-            <div class="amount">20€</div>
-            <div class="desc">par personne<br><strong>avec réservation</strong></div>
+            <div class="amount">25€</div>
+            <div class="desc">avec réservation<br><strong>Repas africain + 1 boisson</strong></div>
           </div>
           <div class="price-item">
-            <div class="amount">25€</div>
-            <div class="desc">par personne<br><strong>sans réservation</strong></div>
+            <div class="amount">15€</div>
+            <div class="desc">sans repas<br><strong>Entrée à la fête</strong></div>
           </div>
         </div>
+        <p style="margin-top:14px; font-size:0.9rem; opacity:0.9;">
+          🛒 Boissons et produits disponibles à l'achat sur place selon la demande
+        </p>
       </div>
 
       <div class="event-location">
@@ -1180,7 +1205,7 @@
   <footer>
     <p>
       © ASP Diakarlo Couture — Tous droits réservés |
-      <a href="#top">Retour en haut</a>
+      <a href="#top" target="_self">Retour en haut</a>
     </p>
     <p style="margin-top:8px; font-size:0.85rem; opacity:0.8;">
       Ensemble, soutenons le développement de nos villages ! 💚
@@ -1337,7 +1362,6 @@
       audio.currentTime = pct * audio.duration;
     });
 
-    // Fermer le panel en cliquant ailleurs
     document.addEventListener('click', (e) => {
       if (panelOpen && !e.target.closest('.audio-float')) {
         toggleAudioPanel();
