@@ -429,6 +429,77 @@
       z-index: 1;
     }
 
+    /* ========== TEXTE IMPACT + VIDÉO YOUTUBE ÉVÉNEMENT ========== */
+    .event-message-card {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 18px;
+      padding: 24px;
+      margin: 25px 0;
+      position: relative;
+      z-index: 1;
+      backdrop-filter: blur(10px);
+    }
+    .event-message-card h3 {
+      color: var(--gold-light);
+      font-family: 'Playfair Display', serif;
+      font-size: 1.55rem;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .event-message-card p {
+      margin-bottom: 12px;
+      font-size: 1rem;
+      opacity: 0.95;
+      line-height: 1.75;
+    }
+    .event-message-card strong { color: var(--gold-light); }
+    .event-hashtags {
+      color: var(--gold-light);
+      font-weight: 700;
+      font-size: 0.92rem;
+      word-break: break-word;
+      margin-top: 14px;
+    }
+    .youtube-box {
+      background: rgba(0,0,0,0.22);
+      border-radius: 18px;
+      padding: 18px;
+      margin: 25px 0;
+      border: 1px solid rgba(255,255,255,0.20);
+      position: relative;
+      z-index: 1;
+    }
+    .youtube-box h3 {
+      color: var(--gold-light);
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+    .youtube-responsive {
+      position: relative;
+      width: 100%;
+      max-width: 850px;
+      margin: 0 auto;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      border-radius: 16px;
+      box-shadow: 0 12px 38px rgba(0,0,0,0.35);
+      border: 4px solid var(--gold);
+      background: #000;
+    }
+    .youtube-responsive iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      border-radius: 12px;
+    }
+
     .price-box {
       background: linear-gradient(135deg, var(--gold), var(--gold-light));
       color: var(--dark);
@@ -1012,6 +1083,59 @@
       <span class="event-badge">🎉 Grand Événement à venir</span>
       <h2>Grand Événement Solidaire</h2>
       <p class="event-subtitle">Projet de moulin au Sénégal — Fête solidaire ouverte au public — Samedi 18 juillet 2026 à 20H</p>
+
+      <div class="youtube-box">
+        <h3>🎬 Vidéo officielle de présentation</h3>
+        <div class="youtube-responsive">
+          <iframe
+            src="https://www.youtube.com/embed/h85Iosa2MdI"
+            title="Vidéo de présentation de l'événement ASP Diakarlo"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <div class="event-message-card">
+        <h3>✨ Une soirée de solidarité, de culture et de partage ✨</h3>
+        <p>
+          Une soirée exceptionnelle vous attend autour de la <strong>solidarité</strong>, de la culture africaine,
+          de la musique, de la convivialité et du partage ❤️💛💚
+        </p>
+        <p>
+          📅 <strong>Samedi 18 juillet 2026</strong> — 🕗 <strong>à partir de 20H00</strong><br>
+          📍 <strong>Maison de quartier — 200 Rue Albert Dupuis, 76000 Rouen</strong>
+        </p>
+        <p>
+          🎶 Ambiance festive avec <strong>DJ ECLAT EVENTS ROUEN</strong>, 👗 défilé de mode africaine,
+          🍛 repas africain, 💃 musique, danse et partage culturel.
+        </p>
+        <p>
+          Cette soirée est organisée pour soutenir le projet de développement communautaire porté par
+          <strong>ASP DIAKARLO</strong>, afin d’aider les villages de <strong>Maroneme</strong> et <strong>Sassar</strong> au Sénégal.
+        </p>
+        <p>
+          🎯 Objectifs : aider les femmes dans leur autonomie, soutenir le développement local,
+          participer à la création d’un moulin à mil, encourager l’éducation et les activités des jeunes,
+          et soutenir les infrastructures locales.
+        </p>
+        <p>
+          🍽️ <strong>Tarifs :</strong> 25€ avec réservation — repas africain + 1 boisson / 15€ entrée simple sans repas.
+        </p>
+        <p>
+          🙏 Les personnes qui souhaitent faire un don ou aider le projet peuvent contacter
+          <strong>Siga Diouf</strong> par WhatsApp au <strong>06 60 10 05 06</strong> ou par email :
+          <strong>sigasene@hotmail.fr</strong> / <strong>asp.diakarlo@gmail.com</strong>.
+        </p>
+        <p>
+          🌍 Ensemble, soutenons le développement de nos villages. Ensemble, changeons des vies.
+        </p>
+        <div class="event-hashtags">
+          #ASPDiakarlo #Solidarité #Sénégal #Afrique #Rouen #ÉvénementSolidaire #DéfiléAfricain
+          #ModeAfricaine #CultureAfricaine #AideAuxVillages #Maroneme #Sassar #ProjetHumanitaire
+          #FêteAfricaine #RepasAfricain #EclatEventsRouen #DéveloppementLocal #EnsembleChangeonsDesVies
+        </div>
+      </div>
 
       <div class="event-dates">
         <div class="date-box">
